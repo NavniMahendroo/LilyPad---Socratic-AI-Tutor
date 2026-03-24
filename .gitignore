@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Local environments and editor settings
+.venv/
+.vscode/
+
+# Secrets
+.env
+!.env.example
+
+# Local runtime caches
+.ncert_cache/
+
+# Local vector/databases and large generated artifacts
+chroma_db/
+chroma_db_universal/
+*.sqlite3
+
+# Downloaded textbook corpora (keep local, do not version)
+ncert_recursive_downloads/
+data/
+jesc1dd/
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
